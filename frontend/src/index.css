@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+font-family: 'Inter', sans-serif;
+}
+
+body{
+  font-family: 'Inter', sans-serif;
+  background:#f8fafc;
+}
+
+h1,h2,h3{
+  font-family:'Poppins',sans-serif;
+}
+
+.glass-card{
+backdrop-filter: blur(14px);
+background: rgba(255,255,255,0.6);
+border:1px solid rgba(255,255,255,0.5);
+padding:24px;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+transition:all .25s ease;
+}
+
+.glass-card:hover{
+transform:translateY(-4px);
+}
+
+.chart-title{
+font-weight:600;
+color:#2563EB;
+margin-bottom:12px;
+}
+
+.alert-card{
+background:rgba(255,0,0,0.08);
+padding:10px;
+border-left:4px solid #ef4444;
+border-radius:6px;
+margin-bottom:6px;
+}
+
+.student-glass-card{
+background: rgba(255,255,255,0.75);
+backdrop-filter: blur(12px);
+padding:24px;
+border-radius:18px;
+box-shadow:0 12px 32px rgba(0,0,0,0.08);
+border:1px solid rgba(255,255,255,0.4);
+transition:all 0.25s ease;
+}
+
+.student-glass-card:hover{
+transform:translateY(-3px);
+box-shadow:0 18px 40px rgba(0,0,0,0.12);
+}
+
+.student-chart-title{
+font-size:20px;
+font-weight:600;
+margin-bottom:14px;
+color:#1E40AF;
+letter-spacing:0.3px;
+}
+
+.student-section-title{
+font-size:26px;
+font-weight:700;
+color:#1F2937;
+margin-bottom:20px;
+}
+
+.student-stat-number{
+font-size:34px;
+font-weight:700;
+color:#2563EB;
+}
+
+.student-label{
+font-size:14px;
+color:#6B7280;
+}
+
+.student-table th{
+font-size:15px;
+font-weight:600;
+color:#374151;
+}
+
+.student-table td{
+font-size:14px;
+color:#4B5563;
+}

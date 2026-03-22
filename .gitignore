@@ -1,0 +1,15 @@
+# FRONTEND
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# BACKEND
+.env
+__pycache__/
+*.pyc
+
+# GENERAL
+.vscode/
+.idea
+.DS_Store
