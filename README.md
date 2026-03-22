@@ -86,13 +86,13 @@ Based on these, it:
 ---
 ### ⚙️ Installation & Setup
 ## Backend Setup
-cd backend
-pip install -r requirements.txt
-python app.py
+- cd backend
+- pip install -r requirements.txt
+- python app.py
 ## Frontend Setup
-cd frontend
-npm install
-npm run dev
+- cd frontend
+- npm install
+- npm run dev
 
 ---
 
